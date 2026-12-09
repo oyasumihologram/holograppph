@@ -5,9 +5,11 @@ html {
 body {
   background: url('https://i.postimg.cc/W1yrdZw1/kittytile.jpg');
   background-attachment: repeat;
+
   color: pink;
 
   display: grid;
+  margin: 100px;
 }
 
 .landing {
