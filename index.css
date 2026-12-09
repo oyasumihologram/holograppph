@@ -1,0 +1,10 @@
+html {
+  --webkit-font-smoothing: none;
+}
+
+body {
+  background: url('https://i.postimg.cc/W1yrdZw1/kittytile.jpg');
+  background-attachment: repeat;
+  color: pink;
+
+}
